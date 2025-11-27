@@ -1,0 +1,107 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Poppins;
+}
+
+html,body{
+    width: 100%;
+    height: 100%;
+    
+}
+
+.container{
+    width: 100%;
+    border: 5px solid rgb(219, 106, 0);
+    /* height: 100%; */
+    background-color: #caf0f8;
+    display: flex;
+    justify-content: center;
+}
+
+.content{
+    width: 85%;
+    max-width: 1200px
+    /* height: 100%; */
+    /* background-color: white; */
+}
+
+
+/* Top Section Starts */
+
+.top-section{
+    margin-top: 80px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+}
+
+.image, img{
+    width: 300px;
+    height: 350px;
+    border-radius: 50%;
+    
+
+}
+
+.image{
+    box-shadow: 10px 5px 5px #ffffff85;
+}
+
+img{
+    object-fit: cover;
+}
+
+.name h1{
+    font-family: fantasy;
+
+}
+
+.name p{
+    text-align: end;
+    opacity: 0.7;
+    
+}
+
+/* Main Section Starts */
+
+.bio-section{
+    padding: 70px 0;
+}
+
+.bio-section h2{
+    margin-bottom: 20px;
+    font-family: monospace;
+}
+
+.para{
+    width: 70%;
+}
+
+.para p{
+    text-align: justify;
+    line-height: 1.6;
+}
+
+.high-section h2{
+    font-family: monospace;
+    
+}
+
+ul li{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-top: 10px;
+}
+
+
+footer p{
+    margin-block: 50px;
+    text-align: end;
+}
+
+footer a{
+    text-decoration: none;
+    font-weight: 700;
+}
+
